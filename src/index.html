@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'">
+<title>IBRA PHONE</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="titlebar"><div class="brand"><img src="icon.png" alt=""><span><b>IBRA</b> PHONE</span></div></div>
+<div class="layout">
+  <aside class="side">
+    <div class="nav on" data-page="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>الرئيسية</div>
+    <div class="nav" data-page="android"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="9" width="14" height="10" rx="2"/><path d="M8 9a4 4 0 0 1 8 0M7 5l1.5 2M17 5l-1.5 2M9 19v2M15 19v2"/><circle cx="9.5" cy="12.5" r=".6" fill="currentColor"/><circle cx="14.5" cy="12.5" r=".6" fill="currentColor"/></svg>أندرويد</div>
+    <div class="nav" data-page="ios"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 5h4"/><circle cx="12" cy="18.3" r=".8" fill="currentColor"/></svg>آيفون</div>
+    <div class="nav" data-page="classic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="11" rx="5"/><path d="M8 11v3M6.5 12.5h3"/><circle cx="15.5" cy="11.5" r=".9" fill="currentColor"/><circle cx="17.5" cy="13.5" r=".9" fill="currentColor"/></svg>ألعاب الآيفون الكلاسيك</div>
+    <div class="nav" data-page="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>الإعدادات</div>
+    <div class="nav" data-page="logs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg>السجل</div>
+    <div class="nav" data-page="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>حول</div>
+    <div class="spacer"></div>
+    <div class="devchip" id="devchip"><span class="dot" id="devdot"></span><span id="devtxt">الأندرويد مطفّي</span></div>
+  </aside>
+
+  <main>
+    <!-- الرئيسية -->
+    <section class="page on" id="page-home">
+      <h1>أهلاً بيك بـ IBRA PHONE</h1>
+      <p class="sub">شغّل تطبيقات وألعاب الأندرويد على حاسبتك، وافحص تطبيقات الآيفون قبل ما تنصبها. اسحب أي ملف <span class="ltr">APK / XAPK / IPA</span> وذبّه هنا.</p>
+      <div class="hero">
+        <div class="plat droid" data-go="android">
+          <div class="pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="9" width="14" height="10" rx="2"/><path d="M8 9a4 4 0 0 1 8 0M7 5l1.5 2M17 5l-1.5 2M9 19v2M15 19v2"/></svg></div>
+          <h2>أندرويد</h2>
+          <p>جهاز أندرويد 14 كامل مع متجر Google Play، ينصّب APK و XAPK وملفات OBB للألعاب، ويشغّل حتى تطبيقات ARM.</p>
+          <div class="row"><span class="badge" id="homeDroidState">…</span></div>
+        </div>
+        <div class="plat ios" data-go="ios">
+          <div class="pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 5h4"/></svg></div>
+          <h2>آيفون</h2>
+          <p>فحص كامل لملف IPA: التشفير، الشهادة، الصلاحيات، توافق iOS، ومعاينة على شاشة آيفون. وتشغيل ألعاب الآيفون القديمة فعلياً.</p>
+          <div class="row"><span class="badge" id="homeIosHist">…</span></div>
+        </div>
+      </div>
+      <div class="gap"></div>
+      <div class="drop" id="homeDrop"><b>اسحب الملف هنا</b><br><span class="small">أو اضغط حتى تختار ملف</span></div>
+    </section>
+
+    <!-- أندرويد -->
+    <section class="page" id="page-android">
+      <div class="row between"><div><h1>أندرويد</h1><p class="sub" style="margin-bottom:14px">جهاز أندرويد كامل داخل الويندوز.</p></div></div>
+
+      <div id="droidSetup" class="card" style="display:none">
+        <h2>تنصيب محرك الأندرويد (مرة وحدة بس)</h2>
+        <p class="muted" style="line-height:1.8;margin-top:0">راح ينزل المحاكي الرسمي من Google مع نظام أندرويد 14 ومتجر Play. الحجم تقريباً <b>2.5 GB</b>، ويحتاج تقريباً <b>8 GB</b> مساحة فاضية.</p>
+        <div class="row"><button class="btn gold" id="btnInstallSdk">تنصيب المحرك</button><button class="btn" id="btnAccel">فحص دعم الحاسبة</button></div>
+        <div id="sdkProg" style="display:none;margin-top:16px"><div class="row between small"><span id="sdkProgTxt">…</span><span id="sdkProgPct" class="ltr"></span></div><div class="progress" style="margin-top:8px"><i id="sdkProgBar"></i></div></div>
+        <div id="accelOut" class="small muted" style="margin-top:12px;line-height:1.8"></div>
+      </div>
+
+      <div id="droidMain" style="display:none">
+        <div class="card">
+          <div class="devbar">
+            <button class="btn green" id="btnStart"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>تشغيل الجهاز</button>
+            <button class="btn danger" id="btnStop" style="display:none">إطفاء</button>
+            <select id="devSel" title="الجهاز"></select>
+            <button class="btn sm" id="btnRefreshDev">تحديث</button>
+            <div style="flex:1"></div>
+            <input type="text" id="connAddr" class="ltr" placeholder="127.0.0.1:5555" style="width:160px">
+            <button class="btn sm" id="btnConnect" title="BlueStacks / LDPlayer / موبايلك">ربط جهاز آخر</button>
+          </div>
+          <div id="bootProg" style="display:none;margin-top:14px"><div class="small muted" id="bootTxt">جاي يشتغل… أول مرة تاخذ دقيقة أو دقيقتين</div><div class="progress indet" style="margin-top:8px"><i></i></div></div>
+        </div>
+
+        <div class="card">
+          <div class="row between">
+            <div class="ctrls">
+              <button class="btn sm" data-key="3">الشاشة الرئيسية</button>
+              <button class="btn sm" data-key="4">رجوع</button>
+              <button class="btn sm" data-key="187">التطبيقات المفتوحة</button>
+              <button class="btn sm" data-key="24">صوت +</button>
+              <button class="btn sm" data-key="25">صوت −</button>
+              <button class="btn sm" id="btnShot">لقطة شاشة</button>
+              <button class="btn sm" id="btnPlay">متجر Play</button>
+              <button class="btn sm" id="btnPush">إرسال ملف للجهاز</button>
+            </div>
+            <button class="btn gold" id="btnInstallApk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg>تنصيب تطبيق</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="row between"><h2 style="margin:0">التطبيقات المنصّبة</h2><div class="row"><input type="text" id="appSearch" placeholder="بحث…" style="width:200px"><button class="btn sm" id="btnRefreshApps">تحديث</button></div></div>
+          <div class="gap"></div>
+          <div class="apps" id="appsGrid"></div>
+          <div class="drop" id="droidDrop" style="margin-top:14px"><b>اسحب APK أو XAPK هنا</b> وينصب على الجهاز مباشرة</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- آيفون -->
+    <section class="page" id="page-ios">
+      <div class="row between">
+        <div><h1>آيفون</h1><p class="sub" style="margin-bottom:14px">افتح ملف IPA وشوف كل شي عنه قبل ما توقّعه وتنصبه.</p></div>
+        <button class="btn gold" id="btnOpenIpa">فتح ملف IPA</button>
+      </div>
+      <div id="iosEmpty">
+        <div class="drop" id="iosDrop"><b>اسحب ملف IPA هنا</b><br><span class="small">الفحص يصير على حاسبتك، بدون انترنت</span></div>
+        <div class="gap"></div>
+        <div class="card"><div class="row between"><h2 style="margin:0">آخر الملفات</h2><button class="btn sm" id="btnClearHist">مسح</button></div><div class="gap"></div><div class="hist" id="histList"></div></div>
+        <div class="card"><h3>ليش ما تشتغل تطبيقات الآيفون الحديثة على الويندوز؟</h3><p class="muted small" style="line-height:1.9;margin:0">تطبيقات الآيفون مبنية على مكتبات نظام iOS الخاصة بأبل، وتطبيقات المتجر مشفّرة ومربوطة بأجهزة أبل. ماكو أي برنامج على الويندوز يشغّلها. لذلك IBRA PHONE يفحص التطبيق بالكامل ويعرضه على شاشة آيفون، والتشغيل الحقيقي يكون لألعاب الآيفون القديمة (32-bit) من قسم "ألعاب الآيفون الكلاسيك".</p></div>
+      </div>
+      <div id="iosReport" style="display:none"></div>
+    </section>
+
+    <!-- كلاسيك -->
+    <section class="page" id="page-classic">
+      <h1>ألعاب الآيفون الكلاسيك</h1>
+      <p class="sub">تشغيل حقيقي لألعاب وتطبيقات الآيفون القديمة (من iPhone OS 2 لحد iOS 4، نسخ 32-bit) عن طريق المحرك المفتوح المصدر touchHLE.</p>
+      <div class="card">
+        <div class="row between">
+          <div><h2 style="margin:0">المحرك</h2><div class="small muted" id="touchState">…</div></div>
+          <div class="row"><button class="btn gold" id="btnTouchInstall">تنصيب / تحديث</button><button class="btn" id="btnTouchPicker">فتح مكتبة الألعاب</button></div>
+        </div>
+        <div id="touchProg" style="display:none;margin-top:14px"><div class="small muted" id="touchProgTxt"></div><div class="progress" style="margin-top:8px"><i id="touchProgBar"></i></div></div>
+      </div>
+      <div class="card">
+        <h2>تشغيل لعبة</h2>
+        <div class="row"><button class="btn gold" id="btnTouchRun">اختيار IPA وتشغيله</button><label class="row small muted"><input type="checkbox" id="touchIpad"> وضع الآيباد</label><button class="btn" id="btnTouchAdd">إضافة IPA للمكتبة</button></div>
+        <div class="gap"></div>
+        <div class="steps small">
+          <div>الملف لازم يكون <b>مفكوك التشفير</b> (decrypted). افحصه أولاً بقسم آيفون، إذا طلع "مناسب لـ touchHLE" يعني راح يشتغل غالباً.</div>
+          <div>التحكم: الماوس = اللمس. الحركة (الإمالة) من الأسهم أو يد التحكم.</div>
+          <div>مو كل الألعاب القديمة تشتغل، المحرك يدعم مجموعة منها وكل إصدار يضيف أكثر.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- الإعدادات -->
+    <section class="page" id="page-settings">
+      <h1>الإعدادات</h1>
+      <p class="sub">إعدادات جهاز الأندرويد وفحص الآيفون.</p>
+      <div class="card">
+        <h2>جهاز الأندرويد</h2>
+        <div class="grid3">
+          <label class="f">شكل الشاشة<select id="sPreset"></select></label>
+          <label class="f">الرام (MB)<select id="sRam"><option>2048</option><option>3072</option><option>4096</option><option>6144</option><option>8192</option></select></label>
+          <label class="f">التخزين (GB)<select id="sStorage"><option>8</option><option>16</option><option>32</option><option>64</option></select></label>
+          <label class="f">أنوية المعالج<select id="sCores"><option>2</option><option>4</option><option>6</option><option>8</option></select></label>
+        </div>
+        <div class="gap"></div>
+        <div class="row"><button class="btn gold" id="btnSaveAvd">حفظ وتطبيق على الجهاز</button><button class="btn danger" id="btnWipe">تصفير الجهاز (حذف كل التطبيقات)</button></div>
+        <p class="small muted">تغيير الإعدادات يصير والجهاز مطفّي.</p>
+      </div>
+      <div class="card">
+        <h2>الآيفون</h2>
+        <div class="grid3"><label class="f">نسخة iOS بموبايلك (للفحص)<input type="text" id="sIOS" class="ltr" placeholder="17.0"></label></div>
+        <div class="gap"></div>
+        <button class="btn gold" id="btnSaveIos">حفظ</button>
+      </div>
+      <div class="card">
+        <h2>عام</h2>
+        <label class="row"><input type="checkbox" id="sNotify"> إشعارات ويندوز (لما ينتهي التنصيب أو يشتغل الجهاز)</label>
+        <div class="gap"></div>
+        <div class="row"><button class="btn" id="btnOpenData">فتح مجلد البيانات</button><span class="small muted mono" id="dataPath"></span></div>
+      </div>
+    </section>
+
+    <!-- السجل -->
+    <section class="page" id="page-logs">
+      <div class="row between"><h1>السجل</h1><button class="btn sm" id="btnCopyLog">نسخ</button></div>
+      <p class="sub">إذا صار أي خطأ، دز لقطة من هنا.</p>
+      <div class="logbox" id="logbox"></div>
+    </section>
+
+    <!-- حول -->
+    <section class="page" id="page-about">
+      <div class="card about">
+        <img src="icon.png" alt="">
+        <h1 style="margin-top:14px">IBRA PHONE</h1>
+        <div class="muted" id="aboutVer"></div>
+        <p style="font-size:17px;margin-top:18px">برمجة وتطوير <b style="color:var(--gold2)">ابراهيم الخزرجي</b></p>
+        <div class="links">
+          <button class="btn gold" data-url="https://ibraprogram.netlify.app/">موقع برامجي</button>
+          <button class="btn" data-url="https://t.me/ibraprogram">تليكرام</button>
+          <button class="btn" data-url="https://www.tiktok.com/@ibraprogram">تيك توك ibraprogram</button>
+        </div>
+        <p class="small muted" style="margin-top:26px;line-height:1.9">محرك الأندرويد: Android Emulator الرسمي من Google — محرك الآيفون الكلاسيك: touchHLE (مفتوح المصدر، MPL-2.0).<br>IBRA PHONE مو تابع لـ Google ولا Apple.</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="dropall" id="dropall">ذب الملف هنا</div>
+<div class="modal" id="modal"><div class="card" id="modalBody"></div></div>
+<div class="toasts" id="toasts"></div>
+<script src="app.js"></script>
+</body>
+</html>
