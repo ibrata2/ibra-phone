@@ -2,7 +2,8 @@ name: Build IBRA PHONE
 
 on:
   push:
-    tags: ['v*']
+    branches: [main]
+    paths-ignore: ['README.md']
   workflow_dispatch:
 
 permissions:
